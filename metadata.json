@@ -1,0 +1,6 @@
+{
+  "name": "Inmate #64 — Gothic Character Folio",
+  "description": "Original 1960s gothic cartoon character design folio and interactive sprite extraction studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
